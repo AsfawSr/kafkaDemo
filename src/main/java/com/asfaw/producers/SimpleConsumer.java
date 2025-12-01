@@ -1,4 +1,4 @@
-package com.asfaw;
+package com.asfaw.producers;
 
 import org.apache.kafka.clients.consumer.*;
 import org.apache.kafka.common.serialization.StringDeserializer;

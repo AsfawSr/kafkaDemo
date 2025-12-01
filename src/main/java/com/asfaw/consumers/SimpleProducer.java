@@ -1,4 +1,4 @@
-package com.asfaw;
+package com.asfaw.consumers;
 
 import org.apache.kafka.clients.producer.*;
 
