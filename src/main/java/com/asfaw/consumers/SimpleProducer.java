@@ -15,7 +15,7 @@ public class SimpleProducer {
 
         try {
             for (int i = 1; i <= 5; i++) {
-                String message = "Message " + i;
+                String message = "Kafka " + i;
                 producer.send(new ProducerRecord<>("demo-topic", Integer.toString(i), message));
                 System.out.println("Sent: " + message);
             }
